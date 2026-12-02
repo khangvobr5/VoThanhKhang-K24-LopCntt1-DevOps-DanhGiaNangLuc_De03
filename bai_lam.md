@@ -1,9 +1,9 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
-Mã sinh viên:
-Lớp:
-Repository:
+Họ tên: Võ Thanh Khang
+Mã sinh viên: PTIT-HCM-057
+Lớp: KS24_CNTT1
+Repository: https://github.com/khangvobr5/VoThanhKhang-K24-LopCntt1-DevOps-DanhGiaNangLuc_De03.git
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
